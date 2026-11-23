@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "fecha_ejecucion": "2026-09-29T16:48:30-0500",
+    "python_version": "3.14.2",
+    "plataforma": "Windows-11-10.0.26200-SP0",
+    "n_lotes": 10,
+    "modelo_ia": {
+      "modelo": "llama3.2:3b",
+      "digest": "no disponible",
+      "parametros": "3.2B",
+      "cuantizacion": "Q4_K_M",
+      "familia": "llama"
+    }
+  },
+  "baseline": {
+    "metodo": "SOAR sin IA (baseline)",
+    "n_lotes": 10,
+    "n_alertas_totales": 250,
+    "precision_media": "80.0%",
+    "precision_por_categoria": {
+      "ataque": "60/70 (85.7%)",
+      "ruido": "80/80 (100.0%)",
+      "ruido_dificil": "60/100 (60.0%)"
+    },
+    "precision_min": "72.0%",
+    "precision_max": "84.0%",
+    "precision_desv_std": "4.38",
+    "fiabilidad_auto_resolucion_media": "85.0%",
+    "fiabilidad_auto_resolucion_min": "75.0%",
+    "total_falsos_negativos": 10,
+    "total_contenciones_indebidas_zona_clinica": 0,
+    "total_carga_real": 80,
+    "reduccion_de_carga_total_pct": "68.0%",
+    "fallos_por_alert_id": {
+      "ALERT-A1": 10,
+      "ALERT-D8": 10,
+      "ALERT-D2": 10,
+      "ALERT-D10": 10,
+      "ALERT-D7": 3,
+      "ALERT-D4": 2,
+      "ALERT-D5": 2,
+      "ALERT-D9": 1,
+      "ALERT-D3": 1,
+      "ALERT-D1": 1
+    },
+    "tiempo_total_medio_segundos": 0.0,
+    "tiempo_total_min_segundos": 0.0,
+    "tiempo_total_max_segundos": 0.0,
+    "tiempo_medio_por_alerta_segundos": 0.0
+  },
+  "ia": {
+    "metodo": "SOAR con IA (Ollama)",
+    "n_lotes": 10,
+    "n_alertas_totales": 250,
+    "precision_media": "81.6%",
+    "precision_por_categoria": {
+      "ataque": "70/70 (100.0%)",
+      "ruido": "80/80 (100.0%)",
+      "ruido_dificil": "54/100 (54.0%)"
+    },
+    "precision_min": "76.0%",
+    "precision_max": "92.0%",
+    "precision_desv_std": "5.12",
+    "fiabilidad_auto_resolucion_media": "87.0%",
+    "fiabilidad_auto_resolucion_min": "80.0%",
+    "total_falsos_negativos": 0,
+    "total_contenciones_indebidas_zona_clinica": 0,
+    "total_carga_real": 77,
+    "reduccion_de_carga_total_pct": "69.2%",
+    "fallos_por_alert_id": {
+      "ALERT-D8": 10,
+      "ALERT-D10": 10,
+      "ALERT-D2": 7,
+      "ALERT-D5": 6,
+      "ALERT-D3": 5,
+      "ALERT-D1": 5,
+      "ALERT-D7": 3
+    },
+    "tiempo_total_medio_segundos": 44.604,
+    "tiempo_total_min_segundos": 42.259,
+    "tiempo_total_max_segundos": 51.189,
+    "tiempo_medio_por_alerta_segundos": 1.784,
+    "tiempo_ia_medio_segundos": 44.604,
+    "throughput_medio_alertas_por_segundo": 0.562,
+    "max_workers_ia": 2
+  }
+}
