@@ -1,6 +1,6 @@
 # SOAR con IA — Centro de Salud Ribera Sur
 
-Capstone del Máster en Ciberseguridad (immune). Pipeline de triage de alertas
+Capstone del Máster en Ciberseguridad (Immune). Pipeline de triage de alertas
 que compara un enfoque de reglas estáticas (baseline, sin IA) frente a un
 modelo de IA local (Ollama), con una capa de gobernanza que nunca permite
 contención automática sobre sistemas clínicos.
@@ -12,6 +12,7 @@ contención automática sobre sistemas clínicos.
   ```bash
   ollama pull llama3.2:3b
   ```
+- **Un entorno virtual (.env)**
 - Dependencias de Python:
   ```bash
   pip install -r requirements.txt
